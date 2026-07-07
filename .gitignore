@@ -1,0 +1,34 @@
+# Build outputs
+**/build/
+**/install/
+**/log/
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+**/MDK-ARM/bin/
+
+# IDE
+.vscode/
+.idea/
+*.uvoptx
+*.uvguix
+
+# Compiled
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.dep
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Windows
+Thumbs.db
+Desktop.ini
